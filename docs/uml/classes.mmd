@@ -1,0 +1,141 @@
+classDiagram
+direction TB
+class Money {
+  +number kurus
+  +plus(Money other) Money
+  +scale(number percent) Money
+}
+class Quantity {
+  +number amount
+  +Unit unit
+  +plus(Quantity other) Quantity
+  +times(number factor) Quantity
+}
+class MenuItem {
+  <<abstract>>
+  +MenuInfo info
+  +string id
+  +Category category
+  +Size[] sizes
+  +price(Size size) Money*
+  +ingredients(Size size) Recipe*
+  #checkSize(Size size) void
+}
+class Dish {
+  -Money base
+  -Recipe recipe
+  +price(Size size) Money
+  +ingredients(Size size) Recipe
+}
+class Beverage {
+  -Money base
+  -Recipe recipe
+  +Size[] sizes
+  +price(Size size) Money
+  +ingredients(Size size) Recipe
+}
+class Combo {
+  +MenuItem[] parts
+  +price(Size size) Money
+  +ingredients(Size size) Recipe
+}
+class PricingPolicy {
+  <<interface>>
+  +string name
+  +apply(Money price) Money
+}
+class StandardPrice {
+  +string name
+  +apply(Money price) Money
+}
+class StudentPrice {
+  +string name
+  +apply(Money price) Money
+}
+class StaffPrice {
+  +string name
+  +apply(Money price) Money
+}
+class Ingredient {
+  +string id
+  +string name
+  +Quantity stock
+  +number threshold
+  +StockEntry[] history
+  +boolean low
+  +record(Movement kind, number amount, string at, string note) Ingredient
+}
+class StockEntry {
+  <<interface>>
+  +Movement kind
+  +number amount
+  +number balance
+  +string at
+  +string note
+}
+%% Id is the second type parameter of Repository. Data is the encoded type of BrowserRepository.
+class Repository~T~ {
+  <<interface>>
+  +findById(Id id) T
+  +findAll() T[]
+  +save(T value) void
+  +delete(Id id) void
+}
+class BrowserRepository~T~ {
+  -KeyValueStore storage
+  -string key
+  -Codec codec
+  -read() Record
+  +findById(string id) T
+  +findAll() T[]
+  +save(T value) void
+  +delete(string id) void
+}
+class MemoryRepository~T~ {
+  -Map rows
+  +findById(string id) T
+  +findAll() T[]
+  +save(T value) void
+  +delete(string id) void
+}
+class Clock {
+  <<interface>>
+  +now() Date
+}
+class StockService {
+  -Repository stock
+  -Clock clock
+  +list() Ingredient[]
+  +find(string id) Ingredient
+  +record(string id, Movement kind, number amount, string note) Ingredient
+}
+class MenuService {
+  -Repository menu
+  -StockService stock
+  +search(Filters filters, PricingPolicy policy) Result[]
+  +details(string id, PricingPolicy policy, Size size) Result
+  -describe(MenuItem item, PricingPolicy policy, Size size) Result
+}
+MenuItem <|-- Dish
+MenuItem <|-- Beverage
+MenuItem <|-- Combo
+Combo "0..*" o-- "2..*" MenuItem : parts
+MenuItem ..> Money : price
+MenuItem ..> Quantity : recipe
+PricingPolicy <|.. StandardPrice
+PricingPolicy <|.. StudentPrice
+PricingPolicy <|.. StaffPrice
+PricingPolicy ..> Money
+Ingredient "1" *-- "0..*" StockEntry : owns history
+Ingredient "1" --> "1" Quantity : stock
+Repository <|.. MemoryRepository
+Repository <|.. BrowserRepository
+MenuService --> PricingPolicy
+MenuService --> StockService
+MenuService --> Repository : menu
+MenuService ..> MenuItem
+StockService --> Repository : stock
+StockService --> Clock
+StockService ..> Ingredient
+DomainError <|-- InvalidValue
+DomainError <|-- InsufficientStock
