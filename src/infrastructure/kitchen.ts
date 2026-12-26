@@ -3,7 +3,9 @@ import type { Clock, Repository } from '../application/ports'
 import { Beverage, Combo, Dish, type MenuItem, StandardPrice, StudentPrice, StaffPrice } from '../domain/menu'
 import { Ingredient } from '../domain/stock'
 import { Money, Quantity, type Unit } from '../domain/values'
-import { menuCodec, stockCodec } from './codecs'
+import { Operations, type IdGenerator } from '../application/operations'
+import { BrowserJournal } from './journal'
+import { menuCodec } from './codecs'
 import { BrowserRepository, type KeyValueStore } from './repository'
 
 const ingredients: [string, string, number, Unit, number][] = [
@@ -59,17 +61,21 @@ export function seed(menu: Repository<MenuItem, string>, stock: Repository<Ingre
   for (const item of offerings()) if (!menu.findById(item.id)) menu.save(item)
 }
 
-export function createKitchen(storage: KeyValueStore, clock: Clock = { now: () => new Date() }) {
+export function createKitchen(storage: KeyValueStore, clock: Clock = { now: () => new Date() },
+  ids: IdGenerator = { next: () => '#' + crypto.randomUUID().slice(0, 8).toUpperCase() }) {
   const menu = new BrowserRepository(storage, 'bahce.menu.v1', menuCodec)
-  const stock = new BrowserRepository(storage, 'bahce.stock.v1', stockCodec)
+  const journal = new BrowserJournal(storage)
+  const stock = journal.stock
   if (!storage.getItem('bahce.seed.v1')) {
     seed(menu, stock)
     storage.setItem('bahce.seed.v1', 'done')
   }
   const inventory = new StockService(stock, clock)
+  const catalog = new MenuService(menu, inventory)
   return {
     inventory,
-    menu: new MenuService(menu, inventory),
+    menu: catalog,
+    operations: new Operations(catalog, inventory, journal, clock, ids),
     policies: [new StandardPrice(), new StudentPrice(), new StaffPrice()],
   }
 }
