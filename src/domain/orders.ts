@@ -36,7 +36,7 @@ export abstract class Lifecycle {
 }
 
 const routes: Record<Status, readonly Status[]> = {
-  Placed: ['Preparing', 'Cancelled'], Preparing: ['Ready'], Ready: ['Completed'],
+  Placed: Object.freeze(['Preparing', 'Cancelled'] as const), Preparing: Object.freeze(['Ready'] as const), Ready: Object.freeze(['Completed'] as const),
   Completed: [], Cancelled: [], Expired: [],
 }
 
@@ -60,7 +60,7 @@ export class Order extends Lifecycle {
   }
   get deadline() { return Date.parse(this.history[0]!.at) + holdMinutes * 60000 }
   overdue(at: string) { return this.status === 'Placed' && Date.parse(at) > this.deadline }
-  actions(at: string): readonly Status[] { return this.overdue(at) ? ['Expired'] : routes[this.status] }
+  actions(at: string): readonly Status[] { return this.overdue(at) ? ['Expired'] : [...routes[this.status]] }
 
   transition(next: Status, at: string): Order {
     if (!this.actions(at).includes(next)) throw new InvalidTransition('Cannot move from ' + this.status + ' to ' + next + '.')

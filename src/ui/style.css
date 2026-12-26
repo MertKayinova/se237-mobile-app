@@ -152,3 +152,52 @@ ion-modal::part(content) {height:auto;max-height:min(840px,91dvh)}
   .stockrow ion-icon {display:none}
 }
 @media(prefers-reduced-motion:reduce) { * {transition:none!important} }
+
+/* Orders, grouped preparation and activity */
+.workbench {display:grid;grid-template-columns:1fr 1.2fr;gap:24px;align-items:start}
+.panel,.totals {background:white;border:1px solid var(--line);border-radius:22px;padding:26px;min-width:0}
+.workbench h2 {margin:0;font-size:26px}
+.panel ion-button,.pad ion-button {margin:16px 0 0}
+.panel p {margin:14px 0 0}
+.stack {display:grid;gap:14px;min-width:0}
+.stack>h2 {margin:4px 0 0}
+.ticketline,.batchpick,.stepper,.actions,.totals {display:flex;align-items:center;gap:12px}
+.ticketline,.batchpick {padding-top:15px;margin-top:15px;border-top:1px solid var(--line)}
+.ticketline,.totals {justify-content:space-between}
+.ticketline small,.batchpick small,.totals strong {display:block;margin-top:4px}
+.batchpick {cursor:pointer}
+.batchpick input {width:21px;height:21px;accent-color:var(--ink);flex-shrink:0}
+.stepper {background:var(--cream);border-radius:30px;gap:3px}
+.stepper button {width:38px;height:40px;font-size:22px}
+.link {font-weight:600;color:#326643;text-decoration:underline;text-underline-offset:4px;min-height:36px}
+.bill {border-top:1px solid var(--line);padding-top:12px;margin:16px 0 8px}
+.bill strong {font-size:22px}
+.line,details {margin-top:14px;font-size:14px;line-height:1.5}
+summary {cursor:pointer;font-weight:600;margin-bottom:5px}
+.notice {margin:0 0 16px}
+.totals {margin-bottom:22px;color:#fff;background:var(--ink);padding:34px 5%}
+.totals small {color:#d5e8cf}
+.totals h2,.totals strong {font-size:36px;margin:6px 0 0}
+.totals h2 {color:#dcf2ac}
+@media(max-width:1100px) {
+  .mast {grid-template-columns:auto 1fr}
+  .location {display:none}
+  nav {justify-self:end}
+  nav button {padding:0 10px}
+}
+@media(max-width:900px) {
+  .mast {display:flex;flex-direction:column;padding:12px 0}
+  .workbench {grid-template-columns:1fr;gap:20px}
+}
+@media(max-width:760px) {
+  nav {max-width:560px;border-radius:18px;gap:2px;padding:4px}
+  nav button {flex-direction:column;gap:4px;border-radius:14px;padding:8px 0;min-width:0;font-size:12px;position:relative}
+  nav button ion-icon {font-size:19px}
+  nav b {position:absolute;top:1px;right:2px;padding:1px 3px;min-width:15px;font-size:10px}
+  .panel {padding:18px}
+  .workbench h2 {font-size:23px}
+  .totals {display:grid;grid-template-columns:1fr 1fr;padding:20px;gap:20px}
+  .totals h2,.totals strong {font-size:26px}
+  .actions {gap:6px;flex-wrap:wrap}
+  .actions ion-button {font-size:14px;flex:1;white-space:nowrap}
+}

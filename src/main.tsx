@@ -13,7 +13,8 @@ setupIonicReact({ mode: 'ios' })
 function launch() {
   try {
     const kitchen = createKitchen(window.localStorage)
-    kitchen.inventory.list()
+    kitchen.operations.overview()
+    kitchen.operations.batches()
     kitchen.menu.search({ query: '', category: 'All', vegetarian: false, available: false }, kitchen.policies[0]!)
     return <KitchenApp {...kitchen} />
   } catch {

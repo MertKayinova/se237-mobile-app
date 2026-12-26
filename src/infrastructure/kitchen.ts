@@ -62,7 +62,7 @@ export function seed(menu: Repository<MenuItem, string>, stock: Repository<Ingre
 }
 
 export function createKitchen(storage: KeyValueStore, clock: Clock = { now: () => new Date() },
-  ids: IdGenerator = { next: () => '#' + crypto.randomUUID().slice(0, 8).toUpperCase() }) {
+  ids: IdGenerator = { next: () => '#' + crypto.getRandomValues(new Uint32Array(1))[0]!.toString(16).padStart(8, '0').toUpperCase() }) {
   const menu = new BrowserRepository(storage, 'bahce.menu.v1', menuCodec)
   const journal = new BrowserJournal(storage)
   const stock = journal.stock

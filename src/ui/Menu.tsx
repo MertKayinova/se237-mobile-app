@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { IonIcon } from '@ionic/react'
+import { IonButton, IonIcon } from '@ionic/react'
 import { arrowForward, checkmark, leafOutline } from 'ionicons/icons'
 import type { MenuService, Filters } from '../application/kitchen'
 import type { PricingPolicy, Size } from '../domain/menu'
@@ -8,9 +8,9 @@ import { Empty, Search, Sheet } from './Common'
 const initial: Filters = { category: 'All', query: '', vegetarian: false, available: false }
 const currency = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'TRY', currencyDisplay: 'narrowSymbol',
   minimumFractionDigits: 0, maximumFractionDigits: 2 })
-const price = (kurus: number) => currency.format(kurus / 100)
+export const price = (kurus: number) => currency.format(kurus / 100)
 
-export function Menu({ menu, policy }: {menu: MenuService, policy: PricingPolicy}) {
+export function Menu({ menu, policy, add }: {menu: MenuService, policy: PricingPolicy, add: (id: string, size: Size) => void}) {
   const [filters, set] = useState(initial)
   const [id, select] = useState('')
   const [size, choose] = useState<Size>('Regular')
@@ -66,6 +66,9 @@ export function Menu({ menu, policy }: {menu: MenuService, policy: PricingPolicy
             <span className={enough ? '' : 'negative'}>{ingredient.stock.amount} {ingredient.stock.unit}</span></div>)}
         {!detail.available && <div className="feedback error">Not enough {detail.recipe.filter(r => !r.enough)
           .map(r => r.ingredient.name.toLowerCase()).join(', ')} for this serving.</div>}
+        <IonButton expand="block" disabled={!detail.available} onClick={() => { select(''); add(id, size) }}>
+          Add to order · {price(detail.price.kurus)}
+        </IonButton>
       </div>
     </Sheet>}
   </>
