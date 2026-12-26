@@ -44,3 +44,5 @@ Order placement, prep batches and the final dashboard are outside this M2 versio
 - [Implementation decisions, checks and AI contribution](docs/M2.md)
 - [Photo sources](docs/PHOTOS.md)
 - [Domain tests](tests/menu.test.ts) · [Service, repository and reload tests](tests/kitchen.test.ts)
+
+[Production offline check and repeat instructions](docs/OFFLINE.md)
