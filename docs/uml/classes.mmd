@@ -139,3 +139,89 @@ StockService --> Clock
 StockService ..> Ingredient
 DomainError <|-- InvalidValue
 DomainError <|-- InsufficientStock
+class Lifecycle {
+  <<abstract>>
+  +string id
+  +Event[] history
+  +Status status
+  #append(Status status, string at) Event[]
+  +transition(Status next, string at) Lifecycle*
+}
+class Event {
+  +Status status
+  +string at
+}
+class Order {
+  +string pricing
+  +OrderLine[] lines
+  +Money total
+  +Recipe needs
+  +number deadline
+  +overdue(string at) boolean
+  +actions(string at) Status[]
+  +transition(Status next, string at) Order
+}
+class OrderLine {
+  +Choice choice
+  +string label
+  +Money unitPrice
+  +Money total
+  +Recipe recipe
+}
+class PrepBatch {
+  +string id
+  +string at
+  +string[] tickets
+  +start(Order[] orders) Order[]
+}
+class IdGenerator {
+  <<interface>>
+  +next() string
+}
+class Journal {
+  <<interface>>
+  +Repository orders
+  +Repository batches
+  +commit(Changes changes) void
+}
+class MemoryJournal {
+  +MemoryRepository stock
+  +commit(Changes changes) void
+}
+class BrowserJournal {
+  -Snapshot snapshot
+  +Repository stock
+  +commit(Changes changes) void
+}
+class Operations {
+  -MenuService menu
+  -StockService stock
+  -Journal journal
+  -Clock clock
+  -IdGenerator ids
+  +quote(Choice[] cart, PricingPolicy policy) Quote
+  +place(Choice[] cart, PricingPolicy policy) Order
+  +change(string id, Status next) Order
+  +prepare(string[] ids) PrepBatch
+  +tickets() TicketView[]
+  +batches() PrepBatch[]
+  +overview() Summary
+  -movements(Order order, boolean release) Ingredient[]
+}
+Lifecycle <|-- Order
+Lifecycle "1" *-- "1..*" Event : history
+Order "1" *-- "1..*" OrderLine : portions
+OrderLine --> Money : unit price
+PrepBatch "0..1" --> "2..*" Order : ticket IDs
+Operations --> Journal
+Operations --> IdGenerator
+Operations --> Clock
+Operations --> StockService
+Operations --> MenuService
+Operations ..> Order : places
+Operations ..> PrepBatch : starts
+Journal <|.. BrowserJournal
+Journal <|.. MemoryJournal
+Journal --> Repository : reads
+DomainError <|-- InvalidTransition
+DomainError <|-- HoldExpired

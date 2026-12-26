@@ -1,0 +1,13 @@
+flowchart TB
+    Root["Composition root • src/main.tsx"]
+    UI["UI • src/ui<br/>Ionic views and input"]
+    App["Application • src/application<br/>Operations, services and ports"]
+    Infra["Infrastructure • src/infrastructure<br/>createKitchen, adapters and codecs"]
+    Domain["Domain • src/domain<br/>Values, rules, orders and stock"]
+    Root --> UI
+    Root --> Infra
+    UI -->|calls| App
+    UI -->|types and errors| Domain
+    Infra -->|implements ports| App
+    Infra -->|rehydrates| Domain
+    App -->|invokes rules| Domain

@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 775.9590000000001 1040" width="775.9590000000001" height="1040" style="--bg:#fafbf7;--fg:#183e33;--accent:#286955;background:var(--bg)">
+<style>
+  500;600;700&amp;display=swap');
+  text { font-family: 'Arial', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="seq-arrow" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" />
+  </marker>
+  <marker id="seq-arrow-open" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
+    <polyline points="0 0, 8 2.5, 0 5" fill="none" stroke="var(--_arrow)" stroke-width="1" />
+  </marker>
+</defs>
+<g class="block" data-type="loop" data-label="Each choice">
+  <rect x="160.421" y="118" width="585.538" height="260" rx="0" ry="0" fill="none" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="160.421" y="118" width="114.01" height="18" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="166.421" y="127" font-size="11" font-weight="600" fill="var(--_text-sec)" dy="3.8499999999999996">loop [Each choice]</text>
+</g>
+<g class="block" data-type="loop" data-label="Each ingredient">
+  <rect x="160.421" y="466" width="585.538" height="180" rx="0" ry="0" fill="none" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="160.421" y="466" width="131.17000000000002" height="18" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="166.421" y="475" font-size="11" font-weight="600" fill="var(--_text-sec)" dy="3.8499999999999996">loop [Each ingredient]</text>
+</g>
+<g class="block" data-type="alt" data-label="Browser write fails">
+  <rect x="30" y="786" width="715.959" height="204" rx="0" ry="0" fill="none" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="30" y="786" width="134.47000000000003" height="18" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="36" y="795" font-size="11" font-weight="600" fill="var(--_text-sec)" dy="3.8499999999999996">alt [Browser write fails]</text>
+  <line x1="30" y1="902" x2="745.959" y2="902" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+  <text x="38" y="916" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">[Single write succeeds]</text>
+</g>
+<g class="block" data-type="alt" data-label="Any quantity rejected">
+  <rect x="30" y="654" width="715.959" height="336" rx="0" ry="0" fill="none" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="30" y="654" width="147.67000000000002" height="18" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="36" y="663" font-size="11" font-weight="600" fill="var(--_text-sec)" dy="3.8499999999999996">alt [Any quantity rejected]</text>
+  <line x1="30" y1="730" x2="745.959" y2="730" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+  <text x="38" y="744" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">[All checks pass]</text>
+</g>
+<line class="lifeline" data-actor="UI" x1="80" y1="70" x2="80" y2="1010" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="S" x1="220" y1="70" x2="220" y2="1010" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="M" x1="366.9385" y1="70" x2="366.9385" y2="1010" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="D" x1="525.3625" y1="70" x2="525.3625" y2="1010" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="R" x1="681.193" y1="70" x2="681.193" y2="1010" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<g class="message" data-from="UI" data-to="S" data-label="place(cart, policy)" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="80" y1="90" x2="220" y2="90" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <text x="150" y="80" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">place(cart, policy)</text>
+</g>
+<g class="message" data-from="S" data-to="M" data-label="details(id, policy, size)" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="220" y1="158" x2="366.9385" y2="158" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <text x="293.46925" y="148" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">details(id, policy, size)</text>
+</g>
+<g class="message" data-from="M" data-to="R" data-label="Read menu and stock via services" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="366.9385" y1="198" x2="681.193" y2="198" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <text x="524.06575" y="188" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Read menu and stock via services</text>
+</g>
+<g class="message" data-from="R" data-to="M" data-label="MenuItem and ingredients" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="681.193" y1="238" x2="366.9385" y2="238" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <text x="524.06575" y="228" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">MenuItem and ingredients</text>
+</g>
+<g class="message" data-from="M" data-to="D" data-label="ingredients, price and policy.apply" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="366.9385" y1="278" x2="525.3625" y2="278" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <text x="446.15049999999997" y="268" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">ingredients, price and policy.apply</text>
+</g>
+<g class="message" data-from="M" data-to="S" data-label="Product and unit price" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="366.9385" y1="318" x2="220" y2="318" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <text x="293.46925" y="308" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Product and unit price</text>
+</g>
+<g class="message" data-from="S" data-to="D" data-label="Create immutable OrderLine" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="220" y1="358" x2="525.3625" y2="358" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <text x="372.68125" y="348" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Create immutable OrderLine</text>
+</g>
+<g class="message" data-from="S" data-to="D" data-label="New Order with ID and clock time" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="220" y1="398" x2="525.3625" y2="398" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <text x="372.68125" y="388" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">New Order with ID and clock time</text>
+</g>
+<g class="message" data-from="D" data-to="S" data-label="Aggregate quantities and total" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="525.3625" y1="438" x2="220" y2="438" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <text x="372.68125" y="428" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Aggregate quantities and total</text>
+</g>
+<g class="message" data-from="S" data-to="R" data-label="StockService.find(id)" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="220" y1="506" x2="681.193" y2="506" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <text x="450.5965" y="496" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">StockService.find(id)</text>
+</g>
+<g class="message" data-from="R" data-to="S" data-label="Ingredient" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="681.193" y1="546" x2="220" y2="546" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <text x="450.5965" y="536" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Ingredient</text>
+</g>
+<g class="message" data-from="S" data-to="D" data-label="record Use on snapshot" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="220" y1="586" x2="525.3625" y2="586" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <text x="372.68125" y="576" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">record Use on snapshot</text>
+</g>
+<g class="message" data-from="D" data-to="S" data-label="Updated copy or typed error" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="525.3625" y1="626" x2="220" y2="626" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <text x="372.68125" y="616" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Updated copy or typed error</text>
+</g>
+<g class="message" data-from="S" data-to="UI" data-label="DomainError with no writes" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="220" y1="694" x2="80" y2="694" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <text x="150" y="684" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">DomainError with no writes</text>
+</g>
+<g class="message" data-from="S" data-to="R" data-label="Journal.commit(order and stock)" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="220" y1="758" x2="681.193" y2="758" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <text x="450.5965" y="748" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Journal.commit(order and stock)</text>
+</g>
+<g class="message" data-from="R" data-to="S" data-label="Discard stage and throw" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="681.193" y1="826" x2="220" y2="826" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <text x="450.5965" y="816" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Discard stage and throw</text>
+</g>
+<g class="message" data-from="S" data-to="UI" data-label="Save failed, keep basket" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="220" y1="866" x2="80" y2="866" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <text x="150" y="856" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Save failed, keep basket</text>
+</g>
+<g class="message" data-from="R" data-to="S" data-label="Committed" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="681.193" y1="930" x2="220" y2="930" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <text x="450.5965" y="920" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Committed</text>
+</g>
+<g class="message" data-from="S" data-to="UI" data-label="Ticket and total" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="220" y1="970" x2="80" y2="970" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <text x="150" y="960" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Ticket and total</text>
+</g>
+<g class="actor" data-id="UI" data-label="Orders" data-type="participant">
+  <rect x="40" y="30" width="80" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="80" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">Orders</text>
+</g>
+<g class="actor" data-id="S" data-label="Operations" data-type="participant">
+  <rect x="170.421" y="30" width="99.158" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="220" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">Operations</text>
+</g>
+<g class="actor" data-id="M" data-label="MenuService" data-type="participant">
+  <rect x="309.57899999999995" y="30" width="114.71900000000001" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="366.9385" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">MenuService</text>
+</g>
+<g class="actor" data-id="D" data-label="Domain objects" data-type="participant">
+  <rect x="464.29799999999994" y="30" width="122.129" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="525.3625" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">Domain objects</text>
+</g>
+<g class="actor" data-id="R" data-label="Repositories" data-type="participant">
+  <rect x="626.427" y="30" width="109.53200000000001" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="681.193" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">Repositories</text>
+</g>
+</svg>

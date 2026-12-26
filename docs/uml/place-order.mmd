@@ -1,0 +1,35 @@
+sequenceDiagram
+    participant UI as Orders
+    participant S as Operations
+    participant M as MenuService
+    participant D as Domain objects
+    participant R as Repositories
+    UI->>S: place(cart, policy)
+    loop Each choice
+        S->>M: details(id, policy, size)
+        M->>R: Read menu and stock via services
+        R-->>M: MenuItem and ingredients
+        M->>D: ingredients, price and policy.apply
+        M-->>S: Product and unit price
+        S->>D: Create immutable OrderLine
+    end
+    S->>D: New Order with ID and clock time
+    D-->>S: Aggregate quantities and total
+    loop Each ingredient
+        S->>R: StockService.find(id)
+        R-->>S: Ingredient
+        S->>D: record Use on snapshot
+        D-->>S: Updated copy or typed error
+    end
+    alt Any quantity rejected
+        S-->>UI: DomainError with no writes
+    else All checks pass
+        S->>R: Journal.commit(order and stock)
+        alt Browser write fails
+            R-->>S: Discard stage and throw
+            S-->>UI: Save failed, keep basket
+        else Single write succeeds
+            R-->>S: Committed
+            S-->>UI: Ticket and total
+        end
+    end

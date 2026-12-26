@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2716.236 1380" width="2716.236" height="1380" style="--bg:#ffffff;--fg:#183c31;--accent:#2f6552;background:var(--bg)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3624.382666666667 2070.3" width="3624.382666666667" height="2070.3" style="--bg:#fafbf7;--fg:#183e33;--accent:#286955;background:var(--bg)">
 <style>
-
-
+  500;600;700&amp;display=swap');
+  500&amp;display=swap');
   text { font-family: 'Arial', system-ui, sans-serif; }
   .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, monospace; }
   svg {
@@ -34,240 +34,257 @@
     <polyline points="0 0, 8 3, 0 6" fill="none" stroke="var(--_arrow)" stroke-width="1.5" />
   </marker>
 </defs>
-<polyline class="class-relationship" data-from="MenuItem" data-to="Dish" data-type="inheritance" data-marker-at="from" points="864.2379999999998,620 864.2379999999998,640 720.7999999999997,640 720.7999999999998,680" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
-<polyline class="class-relationship" data-from="MenuItem" data-to="Beverage" data-type="inheritance" data-marker-at="from" points="817.4779999999998,620 817.4779999999998,630 453.5999999999999,630 453.6,680" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
-<polyline class="class-relationship" data-from="MenuItem" data-to="Combo" data-type="inheritance" data-marker-at="from" points="887.6179999999998,416 887.6179999999999,148" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
-<polyline class="class-relationship" data-from="Combo" data-to="MenuItem" data-type="aggregation" data-marker-at="from" data-label="parts" data-from-cardinality="0..*" data-to-cardinality="2..*" points="811.8846666666666,148 811.8846666666666,158 829.1679999999999,158 829.1679999999999,416" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-aggregation)" />
-<polyline class="class-relationship" data-from="MenuItem" data-to="Money" data-type="dependency" data-marker-at="to" data-label="price" points="910.9979999999998,620 910.9979999999998,888 1138.4026666666664,888 1138.4026666666664,928" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
-<polyline class="class-relationship" data-from="MenuItem" data-to="Quantity" data-type="dependency" data-marker-at="to" data-label="recipe" points="957.7579999999998,620 957.7579999999998,630 921.9979999999998,630 921.9979999999998,878 1769.836,878 1769.836,1132" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
-<polyline class="class-relationship" data-from="PricingPolicy" data-to="StandardPrice" data-type="realization" data-marker-at="from" points="1356.6759999999997,600 1356.6759999999997,630 1552.036,630 1552.0359999999998,680" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
-<polyline class="class-relationship" data-from="PricingPolicy" data-to="StudentPrice" data-type="realization" data-marker-at="from" points="1317.8359999999998,600 1317.8359999999998,680" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
-<polyline class="class-relationship" data-from="PricingPolicy" data-to="StaffPrice" data-type="realization" data-marker-at="from" points="1240.1559999999997,600 1240.1559999999997,630 1102.6359999999997,630 1102.6359999999997,680" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
-<polyline class="class-relationship" data-from="PricingPolicy" data-to="Money" data-type="dependency" data-marker-at="to" points="1278.9959999999999,600 1278.9959999999999,640 1209.7359999999999,640 1209.7359999999999,928" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
-<polyline class="class-relationship" data-from="Ingredient" data-to="StockEntry" data-type="composition" data-marker-at="from" data-label="owns history" data-from-cardinality="1" data-to-cardinality="0..*" points="2025.4026666666666,868 2025.4026666666664,1132" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
-<polyline class="class-relationship" data-from="Ingredient" data-to="Quantity" data-type="association" data-marker-at="to" data-label="stock" data-from-cardinality="1" data-to-cardinality="1" points="1857.2693333333332,868 1857.2693333333332,878 1845.5693333333334,878 1845.5693333333334,1132" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
-<polyline class="class-relationship" data-from="Repository" data-to="MemoryRepository" data-type="realization" data-marker-at="from" points="2534.2026666666666,1072 2534.2026666666666,1082 2364.736,1082 2364.736,1132" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
-<polyline class="class-relationship" data-from="Repository" data-to="BrowserRepository" data-type="realization" data-marker-at="from" points="2585.736,1072 2585.736,1132" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
-<polyline class="class-relationship" data-from="MenuService" data-to="PricingPolicy" data-type="association" data-marker-at="to" points="2203.216,356 2203.216,376 1298.4159999999997,376 1298.4159999999997,496" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
-<polyline class="class-relationship" data-from="MenuService" data-to="StockService" data-type="association" data-marker-at="to" points="2293.536,356 2293.536,458" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
-<polyline class="class-relationship" data-from="MenuService" data-to="Repository" data-type="association" data-marker-at="to" data-label="menu" points="2383.8559999999998,356 2383.8559999999998,366 2585.736,366 2585.736,928" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
-<polyline class="class-relationship" data-from="MenuService" data-to="MenuItem" data-type="dependency" data-marker-at="to" points="2112.896,356 2112.8959999999997,366 946.0679999999998,366 946.0679999999999,416" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
-<polyline class="class-relationship" data-from="StockService" data-to="Repository" data-type="association" data-marker-at="to" data-label="stock" points="2419.636,606 2419.636,630 2534.2026666666666,630 2534.2026666666666,928" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
-<polyline class="class-relationship" data-from="StockService" data-to="Clock" data-type="association" data-marker-at="to" points="2293.536,606 2293.536,680" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
-<polyline class="class-relationship" data-from="StockService" data-to="Ingredient" data-type="dependency" data-marker-at="to" points="2167.436,606 2167.4359999999997,630 1941.336,630 1941.336,680" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="MenuItem" data-to="Dish" data-type="inheritance" data-marker-at="from" points="1399.9513333333334,1038 1399.9513333333334,1068 1477.7913333333333,1068 1477.7913333333331,1098" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="MenuItem" data-to="Beverage" data-type="inheritance" data-marker-at="from" points="1446.7113333333334,1038 1446.7113333333332,1058 1744.9913333333332,1058 1744.9913333333332,1098" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="MenuItem" data-to="Combo" data-type="inheritance" data-marker-at="from" points="1423.3313333333335,834 1423.3313333333333,566" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="Combo" data-to="MenuItem" data-type="aggregation" data-marker-at="from" data-label="parts" data-from-cardinality="0..*" data-to-cardinality="2..*" points="1347.598,566 1347.598,784 1364.8813333333333,784 1364.8813333333335,834" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-aggregation)" />
+<polyline class="class-relationship" data-from="MenuItem" data-to="Money" data-type="dependency" data-marker-at="to" data-label="price" points="1353.1913333333334,1038 1353.1913333333332,1922.3" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="MenuItem" data-to="Quantity" data-type="dependency" data-marker-at="to" data-label="recipe" points="1493.4713333333334,1038 1493.4713333333334,1048 1941.1293333333333,1048 1941.1293333333333,1326 2548.0633333333335,1326 2548.063333333333,1366" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="PricingPolicy" data-to="StandardPrice" data-type="realization" data-marker-at="from" points="2293.5366666666664,765.2 2293.536666666667,804 2488.8966666666665,804 2488.896666666667,834" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="PricingPolicy" data-to="StudentPrice" data-type="realization" data-marker-at="from" points="2332.3766666666666,765.2 2332.376666666667,794 2723.096666666667,794 2723.096666666667,834" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="PricingPolicy" data-to="StaffPrice" data-type="realization" data-marker-at="from" points="2254.6966666666667,765.2 2254.6966666666667,834" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="PricingPolicy" data-to="Money" data-type="dependency" data-marker-at="to" points="2371.2166666666667,765.2 2371.2166666666667,784 2830.1966666666667,784 2830.1966666666667,1872.3 1406.6913333333332,1872.3 1406.6913333333332,1922.3" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="Ingredient" data-to="StockEntry" data-type="composition" data-marker-at="from" data-label="owns history" data-from-cardinality="1" data-to-cardinality="0..*" points="3256.249333333333,1032.6666666666665 3256.2493333333327,1366" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
+<polyline class="class-relationship" data-from="Ingredient" data-to="Quantity" data-type="association" data-marker-at="to" data-label="stock" data-from-cardinality="1" data-to-cardinality="1" points="3088.116,1032.6666666666665 3088.116,1316 2623.796666666667,1316 2623.7966666666666,1366" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="Repository" data-to="MemoryRepository" data-type="realization" data-marker-at="from" points="2120.8300000000004,1267.6 2120.83,1366" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="Repository" data-to="BrowserRepository" data-type="realization" data-marker-at="from" points="2172.3633333333337,1267.6 2172.3633333333337,1316 2341.83,1316 2341.83,1366" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="MenuService" data-to="PricingPolicy" data-type="association" data-marker-at="to" points="2236.9166666666665,566 2236.916666666667,576 2312.956666666667,576 2312.9566666666665,661.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="MenuService" data-to="StockService" data-type="association" data-marker-at="to" points="2327.2366666666667,566 2327.2366666666667,576 2883.23,576 2883.23,626" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="MenuService" data-to="Repository" data-type="association" data-marker-at="to" data-label="menu" points="2146.596666666667,566 2146.596666666667,1123.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="MenuService" data-to="MenuItem" data-type="dependency" data-marker-at="to" points="2056.2766666666666,566 2056.2766666666666,784 1481.7813333333334,784 1481.7813333333334,834" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="StockService" data-to="Repository" data-type="association" data-marker-at="to" data-label="stock" points="2841.1966666666667,774 2841.1966666666667,1048 2185.246666666667,1048 2185.246666666667,1123.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="StockService" data-to="Clock" data-type="association" data-marker-at="to" points="3093.3966666666665,774 3093.3966666666665,784 3504.382666666667,784 3504.382666666667,834" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="StockService" data-to="Ingredient" data-type="dependency" data-marker-at="to" points="2967.2966666666666,774 2967.2966666666666,794 3172.1826666666666,794 3172.1826666666666,844.6666666666666" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
 <polyline class="class-relationship" data-from="DomainError" data-to="InvalidValue" data-type="inheritance" data-marker-at="from" points="100,88 100,148" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
-<polyline class="class-relationship" data-from="DomainError" data-to="InsufficientStock" data-type="inheritance" data-marker-at="from" points="140,88 140,98 260,98 260,148" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="DomainError" data-to="InsufficientStock" data-type="inheritance" data-marker-at="from" points="124,88 124,118 260,118 260,148" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="Lifecycle" data-to="Order" data-type="inheritance" data-marker-at="from" points="881.8666666666667,1038 881.8666666666667,1048 927.85,1048 927.85,1098" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="Lifecycle" data-to="Event" data-type="composition" data-marker-at="from" data-label="history" data-from-cardinality="1" data-to-cardinality="1..*" points="770.9333333333334,1038 770.9333333333333,1366" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
+<polyline class="class-relationship" data-from="Order" data-to="OrderLine" data-type="composition" data-marker-at="from" data-label="portions" data-from-cardinality="1" data-to-cardinality="1..*" points="1002.8,1306 1002.8,1634" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
+<polyline class="class-relationship" data-from="OrderLine" data-to="Money" data-type="association" data-marker-at="to" data-label="unit price" points="1002.8,1782 1002.8,1872.3 1299.6913333333332,1872.3 1299.6913333333332,1922.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="PrepBatch" data-to="Order" data-type="association" data-marker-at="to" data-label="ticket IDs" data-from-cardinality="0..1" data-to-cardinality="2..*" points="1157.3999999999999,764 1157.4,1048 1077.75,1048 1077.75,1098" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="Operations" data-to="Journal" data-type="association" data-marker-at="to" points="1097.55,348 1097.55,398 1649.3646666666666,398 1649.3646666666666,436" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="Operations" data-to="IdGenerator" data-type="association" data-marker-at="to" points="1144.925,348 1144.925,388 1860.4646666666665,388 1860.4646666666665,418" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="Operations" data-to="Clock" data-type="association" data-marker-at="to" points="1287.05,348 1287.05,358 3544.382666666667,358 3544.382666666667,834" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="Operations" data-to="StockService" data-type="association" data-marker-at="to" points="1239.675,348 1239.675,368 3051.3633333333337,368 3051.3633333333337,626" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="Operations" data-to="MenuService" data-type="association" data-marker-at="to" points="1192.3,348 1192.3,378 2191.7566666666667,378 2191.7566666666667,418" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="Operations" data-to="Order" data-type="dependency" data-marker-at="to" data-label="places" points="1002.8,348 1002.8,1098" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="Operations" data-to="PrepBatch" data-type="dependency" data-marker-at="to" data-label="starts" points="1050.175,348 1050.175,408 1157.4,408 1157.3999999999999,636" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="Journal" data-to="BrowserJournal" data-type="realization" data-marker-at="from" points="1594.2146666666667,560 1594.2146666666665,626" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="Journal" data-to="MemoryJournal" data-type="realization" data-marker-at="from" points="1649.3646666666666,560 1649.3646666666666,586 1854.8146666666667,586 1854.8146666666667,626" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="Journal" data-to="Repository" data-type="association" data-marker-at="to" data-label="reads" points="1704.5146666666667,560 1704.5146666666667,576 2045.2766666666666,576 2045.2766666666666,1048 2107.9466666666667,1048 2107.9466666666667,1123.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="DomainError" data-to="InvalidTransition" data-type="inheritance" data-marker-at="from" points="148,88 148,108 420,108 420,148" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="DomainError" data-to="HoldExpired" data-type="inheritance" data-marker-at="from" points="172,88 172,98 580,98 580,148" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-inherit)" />
 <g class="class-node" data-id="Money" data-label="Money">
-  <rect x="1067.0693333333331" y="928" width="214" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="1067.0693333333331" y="928" width="214" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="1174.0693333333331" y="944" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Money</text>
-  <line x1="1067.0693333333331" y1="960" x2="1281.0693333333331" y2="960" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1075.0693333333331" y="974" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">kurus</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
-  <line x1="1067.0693333333331" y1="988" x2="1281.0693333333331" y2="988" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1075.0693333333331" y="1002" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">plus(Money other)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
-  <text x="1075.0693333333331" y="1022" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">scale(number percent)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <rect x="1246.1913333333332" y="1922.3" width="214" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1246.1913333333332" y="1922.3" width="214" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1353.1913333333332" y="1938.3" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Money</text>
+  <line x1="1246.1913333333332" y1="1954.3" x2="1460.1913333333332" y2="1954.3" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1254.1913333333332" y="1968.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">kurus</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
+  <line x1="1246.1913333333332" y1="1982.3" x2="1460.1913333333332" y2="1982.3" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1254.1913333333332" y="1996.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">plus(Money other)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <text x="1254.1913333333332" y="2016.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">scale(number percent)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
 </g>
 <g class="class-node" data-id="Quantity" data-label="Quantity">
-  <rect x="1694.1026666666667" y="1132" width="227.2" height="128" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="1694.1026666666667" y="1132" width="227.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="1807.7026666666666" y="1148" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Quantity</text>
-  <line x1="1694.1026666666667" y1="1164" x2="1921.3026666666667" y2="1164" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1702.1026666666667" y="1178" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">amount</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
-  <text x="1702.1026666666667" y="1198" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">unit</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Unit</tspan></text>
-  <line x1="1694.1026666666667" y1="1212" x2="1921.3026666666667" y2="1212" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1702.1026666666667" y="1226" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">plus(Quantity other)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Quantity</tspan></text>
-  <text x="1702.1026666666667" y="1246" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">times(number factor)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Quantity</tspan></text>
+  <rect x="2472.33" y="1366" width="227.2" height="128" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2472.33" y="1366" width="227.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2585.93" y="1382" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Quantity</text>
+  <line x1="2472.33" y1="1398" x2="2699.5299999999997" y2="1398" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2480.33" y="1412" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">amount</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
+  <text x="2480.33" y="1432" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">unit</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Unit</tspan></text>
+  <line x1="2472.33" y1="1446" x2="2699.5299999999997" y2="1446" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2480.33" y="1460" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">plus(Quantity other)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Quantity</tspan></text>
+  <text x="2480.33" y="1480" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">times(number factor)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Quantity</tspan></text>
 </g>
 <g class="class-node" data-id="MenuItem" data-label="MenuItem" data-annotation="abstract">
-  <rect x="770.7179999999998" y="416" width="233.79999999999998" height="204" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="770.7179999999998" y="416" width="233.79999999999998" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="887.6179999999998" y="428" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;abstract&gt;&gt;</text>
-  <text x="887.6179999999998" y="446" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">MenuItem</text>
-  <line x1="770.7179999999998" y1="464" x2="1004.5179999999998" y2="464" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="778.7179999999998" y="478" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">info</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">MenuInfo</tspan></text>
-  <text x="778.7179999999998" y="498" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">id</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
-  <text x="778.7179999999998" y="518" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">category</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Category</tspan></text>
-  <text x="778.7179999999998" y="538" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">sizes</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Size[]</tspan></text>
-  <line x1="770.7179999999998" y1="552" x2="1004.5179999999998" y2="552" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="778.7179999999998" y="566" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">price(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money*</tspan></text>
-  <text x="778.7179999999998" y="586" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">ingredients(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe*</tspan></text>
-  <text x="778.7179999999998" y="606" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)"># </tspan><tspan fill="var(--_text-sec)">checkSize(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <rect x="1306.4313333333334" y="834" width="233.79999999999998" height="204" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1306.4313333333334" y="834" width="233.79999999999998" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1423.3313333333335" y="846" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;abstract&gt;&gt;</text>
+  <text x="1423.3313333333335" y="864" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">MenuItem</text>
+  <line x1="1306.4313333333334" y1="882" x2="1540.2313333333334" y2="882" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1314.4313333333334" y="896" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">info</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">MenuInfo</tspan></text>
+  <text x="1314.4313333333334" y="916" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">id</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="1314.4313333333334" y="936" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">category</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Category</tspan></text>
+  <text x="1314.4313333333334" y="956" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">sizes</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Size[]</tspan></text>
+  <line x1="1306.4313333333334" y1="970" x2="1540.2313333333334" y2="970" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1314.4313333333334" y="984" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">price(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money*</tspan></text>
+  <text x="1314.4313333333334" y="1004" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">ingredients(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe*</tspan></text>
+  <text x="1314.4313333333334" y="1024" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)"># </tspan><tspan fill="var(--_text-sec)">checkSize(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
 </g>
 <g class="class-node" data-id="Dish" data-label="Dish">
-  <rect x="607.1999999999998" y="680" width="227.2" height="128" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="607.1999999999998" y="680" width="227.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="720.7999999999998" y="696" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Dish</text>
-  <line x1="607.1999999999998" y1="712" x2="834.3999999999999" y2="712" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="615.1999999999998" y="726" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">base</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
-  <text x="615.1999999999998" y="746" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">recipe</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
-  <line x1="607.1999999999998" y1="760" x2="834.3999999999999" y2="760" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="615.1999999999998" y="774" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">price(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
-  <text x="615.1999999999998" y="794" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">ingredients(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
+  <rect x="1364.1913333333332" y="1098" width="227.2" height="128" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1364.1913333333332" y="1098" width="227.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1477.7913333333331" y="1114" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Dish</text>
+  <line x1="1364.1913333333332" y1="1130" x2="1591.3913333333333" y2="1130" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1372.1913333333332" y="1144" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">base</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <text x="1372.1913333333332" y="1164" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">recipe</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
+  <line x1="1364.1913333333332" y1="1178" x2="1591.3913333333333" y2="1178" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1372.1913333333332" y="1192" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">price(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <text x="1372.1913333333332" y="1212" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">ingredients(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
 </g>
 <g class="class-node" data-id="Beverage" data-label="Beverage">
-  <rect x="340" y="680" width="227.2" height="148" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="340" y="680" width="227.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="453.6" y="696" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Beverage</text>
-  <line x1="340" y1="712" x2="567.2" y2="712" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="348" y="726" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">base</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
-  <text x="348" y="746" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">recipe</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
-  <text x="348" y="766" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">sizes</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Size[]</tspan></text>
-  <line x1="340" y1="780" x2="567.2" y2="780" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="348" y="794" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">price(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
-  <text x="348" y="814" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">ingredients(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
+  <rect x="1631.3913333333333" y="1098" width="227.2" height="148" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1631.3913333333333" y="1098" width="227.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1744.9913333333332" y="1114" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Beverage</text>
+  <line x1="1631.3913333333333" y1="1130" x2="1858.5913333333333" y2="1130" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1639.3913333333333" y="1144" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">base</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <text x="1639.3913333333333" y="1164" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">recipe</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
+  <text x="1639.3913333333333" y="1184" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">sizes</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Size[]</tspan></text>
+  <line x1="1631.3913333333333" y1="1198" x2="1858.5913333333333" y2="1198" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1639.3913333333333" y="1212" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">price(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <text x="1639.3913333333333" y="1232" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">ingredients(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
 </g>
 <g class="class-node" data-id="Combo" data-label="Combo">
-  <rect x="736.1513333333332" y="40" width="227.2" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="736.1513333333332" y="40" width="227.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="849.7513333333333" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Combo</text>
-  <line x1="736.1513333333332" y1="72" x2="963.3513333333333" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="744.1513333333332" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">parts</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">MenuItem[]</tspan></text>
-  <line x1="736.1513333333332" y1="100" x2="963.3513333333333" y2="100" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="744.1513333333332" y="114" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">price(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
-  <text x="744.1513333333332" y="134" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">ingredients(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
+  <rect x="1271.8646666666666" y="458" width="227.2" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1271.8646666666666" y="458" width="227.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1385.4646666666665" y="474" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Combo</text>
+  <line x1="1271.8646666666666" y1="490" x2="1499.0646666666667" y2="490" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1279.8646666666666" y="504" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">parts</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">MenuItem[]</tspan></text>
+  <line x1="1271.8646666666666" y1="518" x2="1499.0646666666667" y2="518" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1279.8646666666666" y="532" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">price(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <text x="1279.8646666666666" y="552" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">ingredients(Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
 </g>
 <g class="class-node" data-id="PricingPolicy" data-label="PricingPolicy" data-annotation="interface">
-  <rect x="1201.3159999999998" y="496" width="194.2" height="104" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="1201.3159999999998" y="496" width="194.2" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="1298.4159999999997" y="508" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
-  <text x="1298.4159999999997" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">PricingPolicy</text>
-  <line x1="1201.3159999999998" y1="544" x2="1395.5159999999998" y2="544" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1209.3159999999998" y="558" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">name</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
-  <line x1="1201.3159999999998" y1="572" x2="1395.5159999999998" y2="572" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1209.3159999999998" y="586" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">apply(Money price)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <rect x="2215.8566666666666" y="661.2" width="194.2" height="104" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2215.8566666666666" y="661.2" width="194.2" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2312.9566666666665" y="673.2" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="2312.9566666666665" y="691.2" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">PricingPolicy</text>
+  <line x1="2215.8566666666666" y1="709.2" x2="2410.0566666666664" y2="709.2" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2223.8566666666666" y="723.2" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">name</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <line x1="2215.8566666666666" y1="737.2" x2="2410.0566666666664" y2="737.2" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2223.8566666666666" y="751.2" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">apply(Money price)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
 </g>
 <g class="class-node" data-id="StandardPrice" data-label="StandardPrice">
-  <rect x="1454.936" y="680" width="194.2" height="88" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="1454.936" y="680" width="194.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="1552.0359999999998" y="696" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">StandardPrice</text>
-  <line x1="1454.936" y1="712" x2="1649.136" y2="712" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1462.936" y="726" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">name</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
-  <line x1="1454.936" y1="740" x2="1649.136" y2="740" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1462.936" y="754" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">apply(Money price)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <rect x="2391.796666666667" y="834" width="194.2" height="88" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2391.796666666667" y="834" width="194.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2488.896666666667" y="850" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">StandardPrice</text>
+  <line x1="2391.796666666667" y1="866" x2="2585.996666666667" y2="866" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2399.796666666667" y="880" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">name</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <line x1="2391.796666666667" y1="894" x2="2585.996666666667" y2="894" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2399.796666666667" y="908" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">apply(Money price)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
 </g>
 <g class="class-node" data-id="StudentPrice" data-label="StudentPrice">
-  <rect x="1220.7359999999999" y="680" width="194.2" height="88" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="1220.7359999999999" y="680" width="194.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="1317.8359999999998" y="696" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">StudentPrice</text>
-  <line x1="1220.7359999999999" y1="712" x2="1414.936" y2="712" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1228.7359999999999" y="726" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">name</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
-  <line x1="1220.7359999999999" y1="740" x2="1414.936" y2="740" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1228.7359999999999" y="754" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">apply(Money price)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <rect x="2625.996666666667" y="834" width="194.2" height="88" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2625.996666666667" y="834" width="194.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2723.096666666667" y="850" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">StudentPrice</text>
+  <line x1="2625.996666666667" y1="866" x2="2820.1966666666667" y2="866" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2633.996666666667" y="880" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">name</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <line x1="2625.996666666667" y1="894" x2="2820.1966666666667" y2="894" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2633.996666666667" y="908" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">apply(Money price)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
 </g>
 <g class="class-node" data-id="StaffPrice" data-label="StaffPrice">
-  <rect x="1005.5359999999998" y="680" width="194.2" height="88" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="1005.5359999999998" y="680" width="194.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="1102.6359999999997" y="696" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">StaffPrice</text>
-  <line x1="1005.5359999999998" y1="712" x2="1199.7359999999999" y2="712" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1013.5359999999998" y="726" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">name</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
-  <line x1="1005.5359999999998" y1="740" x2="1199.7359999999999" y2="740" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1013.5359999999998" y="754" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">apply(Money price)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <rect x="2157.596666666667" y="834" width="194.2" height="88" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2157.596666666667" y="834" width="194.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2254.6966666666667" y="850" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">StaffPrice</text>
+  <line x1="2157.596666666667" y1="866" x2="2351.7966666666666" y2="866" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2165.596666666667" y="880" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">name</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <line x1="2157.596666666667" y1="894" x2="2351.7966666666666" y2="894" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2165.596666666667" y="908" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">apply(Money price)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
 </g>
 <g class="class-node" data-id="Ingredient" data-label="Ingredient">
-  <rect x="1689.136" y="680" width="504.4" height="188" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="1689.136" y="680" width="504.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="1941.336" y="696" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Ingredient</text>
-  <line x1="1689.136" y1="712" x2="2193.536" y2="712" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1697.136" y="726" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">id</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
-  <text x="1697.136" y="746" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">name</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
-  <text x="1697.136" y="766" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">stock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Quantity</tspan></text>
-  <text x="1697.136" y="786" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">threshold</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
-  <text x="1697.136" y="806" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">history</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">StockEntry[]</tspan></text>
-  <text x="1697.136" y="826" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">low</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">boolean</tspan></text>
-  <line x1="1689.136" y1="840" x2="2193.536" y2="840" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1697.136" y="854" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">record(Movement kind, number amount, string at, string note)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Ingredient</tspan></text>
+  <rect x="2919.982666666667" y="844.6666666666666" width="504.4" height="188" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2919.982666666667" y="844.6666666666666" width="504.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="3172.1826666666666" y="860.6666666666666" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Ingredient</text>
+  <line x1="2919.982666666667" y1="876.6666666666666" x2="3424.382666666667" y2="876.6666666666666" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2927.982666666667" y="890.6666666666666" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">id</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="2927.982666666667" y="910.6666666666666" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">name</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="2927.982666666667" y="930.6666666666666" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">stock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Quantity</tspan></text>
+  <text x="2927.982666666667" y="950.6666666666666" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">threshold</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
+  <text x="2927.982666666667" y="970.6666666666666" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">history</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">StockEntry[]</tspan></text>
+  <text x="2927.982666666667" y="990.6666666666666" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">low</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">boolean</tspan></text>
+  <line x1="2919.982666666667" y1="1004.6666666666666" x2="3424.382666666667" y2="1004.6666666666666" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2927.982666666667" y="1018.6666666666666" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">record(Movement kind, number amount, string at, string note)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Ingredient</tspan></text>
 </g>
 <g class="class-node" data-id="StockEntry" data-label="StockEntry" data-annotation="interface">
-  <rect x="1961.3026666666665" y="1132" width="128.2" height="164" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="1961.3026666666665" y="1132" width="128.2" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="2025.4026666666664" y="1144" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
-  <text x="2025.4026666666664" y="1162" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">StockEntry</text>
-  <line x1="1961.3026666666665" y1="1180" x2="2089.5026666666663" y2="1180" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1969.3026666666665" y="1194" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">kind</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Movement</tspan></text>
-  <text x="1969.3026666666665" y="1214" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">amount</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
-  <text x="1969.3026666666665" y="1234" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">balance</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
-  <text x="1969.3026666666665" y="1254" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">at</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
-  <text x="1969.3026666666665" y="1274" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">note</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
-  <line x1="1961.3026666666665" y1="1288" x2="2089.5026666666663" y2="1288" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <rect x="3192.149333333333" y="1366" width="128.2" height="164" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="3192.149333333333" y="1366" width="128.2" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="3256.2493333333327" y="1378" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="3256.2493333333327" y="1396" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">StockEntry</text>
+  <line x1="3192.149333333333" y1="1414" x2="3320.3493333333327" y2="1414" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3200.149333333333" y="1428" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">kind</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Movement</tspan></text>
+  <text x="3200.149333333333" y="1448" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">amount</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
+  <text x="3200.149333333333" y="1468" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">balance</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
+  <text x="3200.149333333333" y="1488" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">at</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="3200.149333333333" y="1508" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">note</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <line x1="3192.149333333333" y1="1522" x2="3320.3493333333327" y2="1522" stroke="var(--_node-stroke)" stroke-width="0.75" />
 </g>
 <g class="class-node" data-id="Repository" data-label="Repository&lt;T&gt;" data-annotation="interface">
-  <rect x="2482.6693333333333" y="928" width="154.6" height="144" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="2482.6693333333333" y="928" width="154.6" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="2559.9693333333335" y="940" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
-  <text x="2559.9693333333335" y="958" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Repository&lt;T&gt;</text>
-  <line x1="2482.6693333333333" y1="976" x2="2637.269333333333" y2="976" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <line x1="2482.6693333333333" y1="984" x2="2637.269333333333" y2="984" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="2490.6693333333333" y="998" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findById(Id id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T</tspan></text>
-  <text x="2490.6693333333333" y="1018" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T[]</tspan></text>
-  <text x="2490.6693333333333" y="1038" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">save(T value)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
-  <text x="2490.6693333333333" y="1058" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">delete(Id id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <rect x="2069.296666666667" y="1123.6" width="154.6" height="144" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2069.296666666667" y="1123.6" width="154.6" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2146.5966666666673" y="1135.6" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="2146.5966666666673" y="1153.6" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Repository&lt;T&gt;</text>
+  <line x1="2069.296666666667" y1="1171.6" x2="2223.896666666667" y2="1171.6" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="2069.296666666667" y1="1179.6" x2="2223.896666666667" y2="1179.6" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2077.296666666667" y="1193.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findById(Id id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T</tspan></text>
+  <text x="2077.296666666667" y="1213.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T[]</tspan></text>
+  <text x="2077.296666666667" y="1233.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">save(T value)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <text x="2077.296666666667" y="1253.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">delete(Id id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
 </g>
 <g class="class-node" data-id="BrowserRepository" data-label="BrowserRepository&lt;T&gt;">
-  <rect x="2495.236" y="1132" width="181" height="208" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="2495.236" y="1132" width="181" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="2585.736" y="1148" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">BrowserRepository&lt;T&gt;</text>
-  <line x1="2495.236" y1="1164" x2="2676.236" y2="1164" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="2503.236" y="1178" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">storage</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">KeyValueStore</tspan></text>
-  <text x="2503.236" y="1198" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">key</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
-  <text x="2503.236" y="1218" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">codec</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Codec</tspan></text>
-  <line x1="2495.236" y1="1232" x2="2676.236" y2="1232" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="2503.236" y="1246" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">read()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Record</tspan></text>
-  <text x="2503.236" y="1266" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findById(string id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T</tspan></text>
-  <text x="2503.236" y="1286" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T[]</tspan></text>
-  <text x="2503.236" y="1306" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">save(T value)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
-  <text x="2503.236" y="1326" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">delete(string id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <rect x="2251.33" y="1366" width="181" height="208" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2251.33" y="1366" width="181" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2341.83" y="1382" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">BrowserRepository&lt;T&gt;</text>
+  <line x1="2251.33" y1="1398" x2="2432.33" y2="1398" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2259.33" y="1412" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">storage</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">KeyValueStore</tspan></text>
+  <text x="2259.33" y="1432" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">key</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="2259.33" y="1452" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">codec</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Codec</tspan></text>
+  <line x1="2251.33" y1="1466" x2="2432.33" y2="1466" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2259.33" y="1480" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">read()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Record</tspan></text>
+  <text x="2259.33" y="1500" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findById(string id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T</tspan></text>
+  <text x="2259.33" y="1520" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T[]</tspan></text>
+  <text x="2259.33" y="1540" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">save(T value)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <text x="2259.33" y="1560" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">delete(string id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
 </g>
 <g class="class-node" data-id="MemoryRepository" data-label="MemoryRepository&lt;T&gt;">
-  <rect x="2274.236" y="1132" width="181" height="148" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="2274.236" y="1132" width="181" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="2364.736" y="1148" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">MemoryRepository&lt;T&gt;</text>
-  <line x1="2274.236" y1="1164" x2="2455.236" y2="1164" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="2282.236" y="1178" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">rows</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Map</tspan></text>
-  <line x1="2274.236" y1="1192" x2="2455.236" y2="1192" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="2282.236" y="1206" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findById(string id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T</tspan></text>
-  <text x="2282.236" y="1226" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T[]</tspan></text>
-  <text x="2282.236" y="1246" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">save(T value)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
-  <text x="2282.236" y="1266" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">delete(string id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <rect x="2030.3300000000002" y="1366" width="181" height="148" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2030.3300000000002" y="1366" width="181" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2120.83" y="1382" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">MemoryRepository&lt;T&gt;</text>
+  <line x1="2030.3300000000002" y1="1398" x2="2211.33" y2="1398" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2038.3300000000002" y="1412" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">rows</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Map</tspan></text>
+  <line x1="2030.3300000000002" y1="1426" x2="2211.33" y2="1426" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2038.3300000000002" y="1440" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findById(string id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T</tspan></text>
+  <text x="2038.3300000000002" y="1460" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">findAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">T[]</tspan></text>
+  <text x="2038.3300000000002" y="1480" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">save(T value)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <text x="2038.3300000000002" y="1500" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">delete(string id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
 </g>
 <g class="class-node" data-id="Clock" data-label="Clock" data-annotation="interface">
-  <rect x="2233.536" y="680" width="120" height="84" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="2233.536" y="680" width="120" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="2293.536" y="692" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
-  <text x="2293.536" y="710" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Clock</text>
-  <line x1="2233.536" y1="728" x2="2353.536" y2="728" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <line x1="2233.536" y1="736" x2="2353.536" y2="736" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="2241.536" y="750" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">now()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Date</tspan></text>
+  <rect x="3464.382666666667" y="834" width="120" height="84" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="3464.382666666667" y="834" width="120" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="3524.382666666667" y="846" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="3524.382666666667" y="864" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Clock</text>
+  <line x1="3464.382666666667" y1="882" x2="3584.382666666667" y2="882" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="3464.382666666667" y1="890" x2="3584.382666666667" y2="890" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3472.382666666667" y="904" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">now()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Date</tspan></text>
 </g>
 <g class="class-node" data-id="StockService" data-label="StockService">
-  <rect x="2041.336" y="458" width="504.4" height="148" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="2041.336" y="458" width="504.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="2293.536" y="474" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">StockService</text>
-  <line x1="2041.336" y1="490" x2="2545.736" y2="490" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="2049.3360000000002" y="504" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">stock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Repository</tspan></text>
-  <text x="2049.3360000000002" y="524" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">clock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Clock</tspan></text>
-  <line x1="2041.336" y1="538" x2="2545.736" y2="538" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="2049.3360000000002" y="552" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">list()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Ingredient[]</tspan></text>
-  <text x="2049.3360000000002" y="572" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">find(string id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Ingredient</tspan></text>
-  <text x="2049.3360000000002" y="592" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">record(string id, Movement kind, number amount, string note)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Ingredient</tspan></text>
+  <rect x="2715.096666666667" y="626" width="504.4" height="148" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2715.096666666667" y="626" width="504.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2967.2966666666666" y="642" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">StockService</text>
+  <line x1="2715.096666666667" y1="658" x2="3219.496666666667" y2="658" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2723.096666666667" y="672" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">stock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Repository</tspan></text>
+  <text x="2723.096666666667" y="692" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">clock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Clock</tspan></text>
+  <line x1="2715.096666666667" y1="706" x2="3219.496666666667" y2="706" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2723.096666666667" y="720" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">list()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Ingredient[]</tspan></text>
+  <text x="2723.096666666667" y="740" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">find(string id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Ingredient</tspan></text>
+  <text x="2723.096666666667" y="760" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">record(string id, Movement kind, number amount, string note)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Ingredient</tspan></text>
 </g>
 <g class="class-node" data-id="MenuService" data-label="MenuService">
-  <rect x="2022.576" y="208" width="451.59999999999997" height="148" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="2022.576" y="208" width="451.59999999999997" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="2248.376" y="224" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">MenuService</text>
-  <line x1="2022.576" y1="240" x2="2474.176" y2="240" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="2030.576" y="254" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">menu</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Repository</tspan></text>
-  <text x="2030.576" y="274" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">stock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">StockService</tspan></text>
-  <line x1="2022.576" y1="288" x2="2474.176" y2="288" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="2030.576" y="302" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">search(Filters filters, PricingPolicy policy)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Result[]</tspan></text>
-  <text x="2030.576" y="322" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">details(string id, PricingPolicy policy, Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Result</tspan></text>
-  <text x="2030.576" y="342" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">describe(MenuItem item, PricingPolicy policy, Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Result</tspan></text>
+  <rect x="1965.9566666666667" y="418" width="451.59999999999997" height="148" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1965.9566666666667" y="418" width="451.59999999999997" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2191.7566666666667" y="434" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">MenuService</text>
+  <line x1="1965.9566666666667" y1="450" x2="2417.556666666667" y2="450" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1973.9566666666667" y="464" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">menu</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Repository</tspan></text>
+  <text x="1973.9566666666667" y="484" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">stock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">StockService</tspan></text>
+  <line x1="1965.9566666666667" y1="498" x2="2417.556666666667" y2="498" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1973.9566666666667" y="512" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">search(Filters filters, PricingPolicy policy)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Result[]</tspan></text>
+  <text x="1973.9566666666667" y="532" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">details(string id, PricingPolicy policy, Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Result</tspan></text>
+  <text x="1973.9566666666667" y="552" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">describe(MenuItem item, PricingPolicy policy, Size size)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Result</tspan></text>
 </g>
 <g class="class-node" data-id="DomainError" data-label="DomainError">
-  <rect x="60" y="40" width="120" height="48" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="60" y="40" width="120" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="120" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">DomainError</text>
-  <line x1="60" y1="72" x2="180" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <line x1="60" y1="80" x2="180" y2="80" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <rect x="76" y="40" width="120" height="48" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="76" y="40" width="120" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="136" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">DomainError</text>
+  <line x1="76" y1="72" x2="196" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="76" y1="80" x2="196" y2="80" stroke="var(--_node-stroke)" stroke-width="0.75" />
 </g>
 <g class="class-node" data-id="InvalidValue" data-label="InvalidValue">
   <rect x="40" y="148" width="120" height="48" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
@@ -283,33 +300,189 @@
   <line x1="200" y1="180" x2="320" y2="180" stroke="var(--_node-stroke)" stroke-width="0.75" />
   <line x1="200" y1="188" x2="320" y2="188" stroke="var(--_node-stroke)" stroke-width="0.75" />
 </g>
+<g class="class-node" data-id="Lifecycle" data-label="Lifecycle" data-annotation="abstract">
+  <rect x="660" y="874" width="332.8" height="164" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="660" y="874" width="332.8" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="826.4" y="886" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;abstract&gt;&gt;</text>
+  <text x="826.4" y="904" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Lifecycle</text>
+  <line x1="660" y1="922" x2="992.8" y2="922" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="668" y="936" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">id</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="668" y="956" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">history</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Event[]</tspan></text>
+  <text x="668" y="976" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">status</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Status</tspan></text>
+  <line x1="660" y1="990" x2="992.8" y2="990" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="668" y="1004" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)"># </tspan><tspan fill="var(--_text-sec)">append(Status status, string at)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Event[]</tspan></text>
+  <text x="668" y="1024" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">transition(Status next, string at)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Lifecycle*</tspan></text>
+</g>
+<g class="class-node" data-id="Event" data-label="Event">
+  <rect x="710.1333333333333" y="1366" width="121.6" height="88" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="710.1333333333333" y="1366" width="121.6" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="770.9333333333333" y="1382" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Event</text>
+  <line x1="710.1333333333333" y1="1398" x2="831.7333333333333" y2="1398" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="718.1333333333333" y="1412" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">status</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Status</tspan></text>
+  <text x="718.1333333333333" y="1432" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">at</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <line x1="710.1333333333333" y1="1446" x2="831.7333333333333" y2="1446" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="Order" data-label="Order">
+  <rect x="852.9" y="1098" width="299.8" height="208" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="852.9" y="1098" width="299.8" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1002.8" y="1114" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Order</text>
+  <line x1="852.9" y1="1130" x2="1152.7" y2="1130" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="860.9" y="1144" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">pricing</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="860.9" y="1164" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">lines</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">OrderLine[]</tspan></text>
+  <text x="860.9" y="1184" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">total</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <text x="860.9" y="1204" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">needs</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
+  <text x="860.9" y="1224" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">deadline</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">number</tspan></text>
+  <line x1="852.9" y1="1238" x2="1152.7" y2="1238" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="860.9" y="1252" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">overdue(string at)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">boolean</tspan></text>
+  <text x="860.9" y="1272" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">actions(string at)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Status[]</tspan></text>
+  <text x="860.9" y="1292" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">transition(Status next, string at)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Order</tspan></text>
+</g>
+<g class="class-node" data-id="OrderLine" data-label="OrderLine">
+  <rect x="935.4" y="1634" width="134.8" height="148" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="935.4" y="1634" width="134.8" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1002.8" y="1650" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">OrderLine</text>
+  <line x1="935.4" y1="1666" x2="1070.2" y2="1666" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="943.4" y="1680" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">choice</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Choice</tspan></text>
+  <text x="943.4" y="1700" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">label</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="943.4" y="1720" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">unitPrice</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <text x="943.4" y="1740" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">total</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Money</tspan></text>
+  <text x="943.4" y="1760" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">recipe</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Recipe</tspan></text>
+  <line x1="935.4" y1="1774" x2="1070.2" y2="1774" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="PrepBatch" data-label="PrepBatch">
+  <rect x="1043.8" y="636" width="227.2" height="128" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1043.8" y="636" width="227.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1157.3999999999999" y="652" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">PrepBatch</text>
+  <line x1="1043.8" y1="668" x2="1271" y2="668" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1051.8" y="682" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">id</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="1051.8" y="702" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">at</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="1051.8" y="722" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">tickets</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string[]</tspan></text>
+  <line x1="1043.8" y1="736" x2="1271" y2="736" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1051.8" y="750" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">start(Order[] orders)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Order[]</tspan></text>
+</g>
+<g class="class-node" data-id="IdGenerator" data-label="IdGenerator" data-annotation="interface">
+  <rect x="1799.6646666666666" y="418" width="121.6" height="84" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1799.6646666666666" y="418" width="121.6" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1860.4646666666665" y="430" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="1860.4646666666665" y="448" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">IdGenerator</text>
+  <line x1="1799.6646666666666" y1="466" x2="1921.2646666666665" y2="466" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1799.6646666666666" y1="474" x2="1921.2646666666665" y2="474" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1807.6646666666666" y="488" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">next()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+</g>
+<g class="class-node" data-id="Journal" data-label="Journal" data-annotation="interface">
+  <rect x="1539.0646666666667" y="436" width="220.6" height="124" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1539.0646666666667" y="436" width="220.6" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1649.3646666666666" y="448" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="1649.3646666666666" y="466" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Journal</text>
+  <line x1="1539.0646666666667" y1="484" x2="1759.6646666666666" y2="484" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1547.0646666666667" y="498" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">orders</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Repository</tspan></text>
+  <text x="1547.0646666666667" y="518" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">batches</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Repository</tspan></text>
+  <line x1="1539.0646666666667" y1="532" x2="1759.6646666666666" y2="532" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1547.0646666666667" y="546" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">commit(Changes changes)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+</g>
+<g class="class-node" data-id="MemoryJournal" data-label="MemoryJournal">
+  <rect x="1744.5146666666667" y="626" width="220.6" height="88" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1744.5146666666667" y="626" width="220.6" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1854.8146666666667" y="642" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">MemoryJournal</text>
+  <line x1="1744.5146666666667" y1="658" x2="1965.1146666666666" y2="658" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1752.5146666666667" y="672" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">stock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">MemoryRepository</tspan></text>
+  <line x1="1744.5146666666667" y1="686" x2="1965.1146666666666" y2="686" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1752.5146666666667" y="700" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">commit(Changes changes)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+</g>
+<g class="class-node" data-id="BrowserJournal" data-label="BrowserJournal">
+  <rect x="1483.9146666666666" y="626" width="220.6" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1483.9146666666666" y="626" width="220.6" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1594.2146666666665" y="642" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">BrowserJournal</text>
+  <line x1="1483.9146666666666" y1="658" x2="1704.5146666666665" y2="658" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1491.9146666666666" y="672" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">snapshot</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Snapshot</tspan></text>
+  <text x="1491.9146666666666" y="692" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">stock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Repository</tspan></text>
+  <line x1="1483.9146666666666" y1="706" x2="1704.5146666666665" y2="706" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1491.9146666666666" y="720" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">commit(Changes changes)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+</g>
+<g class="class-node" data-id="Operations" data-label="Operations">
+  <rect x="955.425" y="40" width="379" height="308" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="955.425" y="40" width="379" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1144.925" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Operations</text>
+  <line x1="955.425" y1="72" x2="1334.425" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="963.425" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">menu</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">MenuService</tspan></text>
+  <text x="963.425" y="106" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">stock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">StockService</tspan></text>
+  <text x="963.425" y="126" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">journal</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Journal</tspan></text>
+  <text x="963.425" y="146" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">clock</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Clock</tspan></text>
+  <text x="963.425" y="166" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">ids</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">IdGenerator</tspan></text>
+  <line x1="955.425" y1="180" x2="1334.425" y2="180" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="963.425" y="194" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">quote(Choice[] cart, PricingPolicy policy)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Quote</tspan></text>
+  <text x="963.425" y="214" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">place(Choice[] cart, PricingPolicy policy)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Order</tspan></text>
+  <text x="963.425" y="234" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">change(string id, Status next)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Order</tspan></text>
+  <text x="963.425" y="254" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">prepare(string[] ids)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">PrepBatch</tspan></text>
+  <text x="963.425" y="274" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">tickets()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">TicketView[]</tspan></text>
+  <text x="963.425" y="294" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">batches()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">PrepBatch[]</tspan></text>
+  <text x="963.425" y="314" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">overview()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Summary</tspan></text>
+  <text x="963.425" y="334" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">movements(Order order, boolean release)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Ingredient[]</tspan></text>
+</g>
+<g class="class-node" data-id="InvalidTransition" data-label="InvalidTransition">
+  <rect x="360" y="148" width="120" height="48" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="360" y="148" width="120" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="420" y="164" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">InvalidTransition</text>
+  <line x1="360" y1="180" x2="480" y2="180" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="360" y1="188" x2="480" y2="188" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="HoldExpired" data-label="HoldExpired">
+  <rect x="520" y="148" width="120" height="48" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="520" y="148" width="120" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="580" y="164" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">HoldExpired</text>
+  <line x1="520" y1="180" x2="640" y2="180" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="520" y1="188" x2="640" y2="188" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
 
 
 
-<text x="809.8689999999999" y="274" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">parts</text>
-<text x="797.8846666666666" y="162" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">0..*</text>
-<text x="815.1679999999999" y="402" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">2..*</text>
-<text x="891.6989999999998" y="766" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">price</text>
-<text x="945.2669999999998" y="766" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">recipe</text>
+<text x="1328.299" y="692" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">parts</text>
+<text x="1333.598" y="580" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">0..*</text>
+<text x="1350.8813333333335" y="820" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">2..*</text>
+<text x="1373.4903333333332" y="1462" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">price</text>
+<text x="1918.8603333333333" y="1194" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">recipe</text>
 
 
 
 
-<text x="1988.5806666666667" y="992" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">owns history</text>
-<text x="2011.4026666666666" y="882" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1</text>
-<text x="2011.4026666666664" y="1118" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">0..*</text>
-<text x="1825.6763333333333" y="992" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">stock</text>
-<text x="1843.2693333333332" y="882" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1</text>
-<text x="1831.5693333333334" y="1118" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1</text>
+<text x="3219.427333333333" y="1194" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">owns history</text>
+<text x="3242.249333333333" y="1046.6666666666665" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1</text>
+<text x="3242.2493333333327" y="1352" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">0..*</text>
+<text x="3068.223" y="1194" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">stock</text>
+<text x="3074.116" y="1046.6666666666665" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1</text>
+<text x="2609.7966666666666" y="1352" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1</text>
 
 
 
 
-<text x="2606.035" y="510" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">menu</text>
+<text x="2127.297666666667" y="692" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">menu</text>
 
-<text x="2514.3096666666665" y="766" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">stock</text>
+<text x="2862.0896666666667" y="928" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">stock</text>
 
 
+
+
+
+<text x="747.4763333333334" y="1194" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">history</text>
+<text x="756.9333333333334" y="1052" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1</text>
+<text x="756.9333333333333" y="1352" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1..*</text>
+<text x="976.373" y="1462" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">portions</text>
+<text x="988.8" y="1320" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1</text>
+<text x="988.8" y="1620" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1..*</text>
+<text x="974.294" y="1844.15" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">unit price</text>
+<text x="1186.3120000000001" y="928" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">ticket IDs</text>
+<text x="1143.3999999999999" y="778" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">0..1</text>
+<text x="1063.75" y="1084" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">2..*</text>
+
+
+
+
+
+<text x="979.9370000000001" y="692" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">places</text>
+<text x="1178.8870000000002" y="484" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">starts</text>
+
+
+<text x="2024.1956666666665" y="692" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">reads</text>
 
 
 </svg>
