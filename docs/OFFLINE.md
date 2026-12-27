@@ -19,3 +19,22 @@ OpenAI Codex assisted with the flow, test implementation and browser verificatio
 After the storage change, the production build from code commit 6b3a7e4 was opened at a fresh origin on port 4226. After the initial load, the server was stopped and connection refusal was verified. The browser reloaded, recorded a 30 g restock and closed the tab. Reopening the address in another tab restored both the available toast and the identical single entry at 21:39:33 local time.
 
 With the server still down, placing one toast reserved the entire 90 g. Reloading showed an unavailable toast and a saved 220 lira ticket. Cancelling that ticket and reloading restored availability. The three ledger balances in chronological order were 90 g, 0 g and 90 g, with the same ticket ID on the final two rows. No additional seed records appeared.
+
+## Duplicate cancellation after reopening • Issue #2
+
+On 28 December 2026 a fresh production preview at 127.0.0.1:4252 was loaded, then stopped. An HTTP request confirmed connection refusal. All subsequent actions used the cached app on the same origin.
+
+1. Restock 30 g of avocado from the initial 60 g. Place one avocado toast. Ticket `#CE9DCDFA` reserves 90 g. The menu now marks the toast unavailable.
+2. View the same placed ticket in a second offline tab. Cancel in the first tab and reload. The restored ticket is Cancelled, has two events and no Cancel order button.
+3. Retry using the still-visible action in the second tab before it refreshes. This forces the same request through the service. It reports “Cannot move from Cancelled to Cancelled.”
+4. Reload and inspect Kitchen stock → Avocado. The ledger contains just these three rows, shown here in chronological order.
+
+| Local time | Movement | Balance | Reason |
+| --- | --- | --- | --- |
+| 00:40:36 | +30 g | 90 g | Manual restock |
+| 00:40:46 | −90 g | 0 g | Placed · #CE9DCDFA |
+| 00:40:52 | +90 g | 90 g | Cancelled · #CE9DCDFA |
+
+There is one return for the ticket. Operations.change reads the saved order before calling Order.transition. A cancelled order has no outgoing transitions, so the second call fails before stock movement or commit. The two tabs simulate a stale request in sequence. Simultaneous writes remain outside the single-tab design.
+
+The cancellation case in [operations.test.ts](../tests/operations.test.ts) checks the service guard with memory and JSON storage. The JSON test recreates the kitchen before retrying and again before asserting every balance, exactly one matching return, two ticket events and zero sales. It also includes other menu items to verify all ingredients remain unchanged.
